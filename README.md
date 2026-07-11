@@ -260,7 +260,7 @@ Applied design-thinking principles to real interface design tasks.
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Esakkiraja-28&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F0524&title_color=A78BFA&icon_color=8B5CF6&text_color=E8DFFF" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Esakkiraja-28&theme=tokyonight&hide_border=true&background=0F0524&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
+<img height="165" src="https://streak-stats.demolab.com?user=Esakkiraja-28&theme=tokyonight&hide_border=true&background=0F0524&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
 
 <br/>
 
@@ -274,7 +274,7 @@ Applied design-thinking principles to real interface design tasks.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Esakkiraja-28&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" />
+<img src="https://github-profile-trophy.vercel.app/?username=Esakkiraja-28&theme=darkhub&no-frame=true&no-bg=true&column=7" />
 
 </div>
 
